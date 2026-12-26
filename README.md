@@ -1,10 +1,12 @@
 # zed-posting
 
+**Español** | [English](README.en.md)
+
 [Posting](https://github.com/darrenburns/posting), un cliente HTTP tipo Postman, en una pestaña de Zed (Windows).
 
 ## Instalar
 
-Requiere Node y [uv](https://docs.astral.sh/uv/).
+Requiere Node 22.19 o posterior y [uv](https://docs.astral.sh/uv/).
 
     uv tool install posting
     npm install
