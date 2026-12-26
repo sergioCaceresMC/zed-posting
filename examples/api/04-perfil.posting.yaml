@@ -1,0 +1,7 @@
+name: Mi perfil
+description: Usa el token guardado al iniciar sesión.
+url: $BASE_URL/me
+auth:
+  type: bearer_token
+  bearer_token:
+    token: $TOKEN

@@ -1,0 +1,12 @@
+name: Crear tarea
+description: POST con JSON.
+method: POST
+url: $BASE_URL/tasks
+body:
+  content: |-
+    {
+      "title": "Probar Posting"
+    }
+headers:
+- name: Content-Type
+  value: application/json

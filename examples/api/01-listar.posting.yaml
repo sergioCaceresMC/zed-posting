@@ -1,0 +1,6 @@
+name: Listar tareas
+description: GET con un parámetro de consulta.
+url: $BASE_URL/tasks
+params:
+- name: limit
+  value: '2'

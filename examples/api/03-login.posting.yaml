@@ -1,0 +1,15 @@
+name: Iniciar sesión
+description: Guarda el token de la respuesta en la variable TOKEN. Envíala antes que Mi perfil.
+method: POST
+url: $BASE_URL/login
+body:
+  content: |-
+    {
+      "user": "$API_USER",
+      "password": "$API_PASSWORD"
+    }
+headers:
+- name: Content-Type
+  value: application/json
+scripts:
+  on_response: scripts/save_token.py

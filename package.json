@@ -1,0 +1,19 @@
+{
+  "name": "zed-posting",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Posting, un cliente HTTP tipo Postman, en una pestaña de Zed",
+  "type": "module",
+  "engines": {
+    "node": ">=22.19"
+  },
+  "scripts": {
+    "setup": "node scripts/configure.mjs install",
+    "remove": "node scripts/configure.mjs uninstall",
+    "demo:api": "node examples/server.mjs",
+    "test": "node --test test/configure.test.mjs"
+  },
+  "dependencies": {
+    "jsonc-parser": "3.3.1"
+  }
+}
