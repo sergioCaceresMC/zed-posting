@@ -125,3 +125,7 @@ Con `npm run demo:api` en marcha, en PowerShell:
     uv tool uninstall posting
 
 Las carpetas `api/` de tus proyectos se conservan.
+
+## Licencia
+
+[MIT](LICENSE). Posting se instala aparte y tiene su propia licencia (Apache 2.0).
